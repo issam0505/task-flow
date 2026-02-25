@@ -1,0 +1,9 @@
+.main {
+  flex: 1;
+  padding: 1rem;
+  overflow: auto;
+}
+.board { display:flex; gap:1rem; align-items:flex-start; }
+.column { width: 260px; background: #fff; padding: 0.75rem; border-radius:6px; box-shadow:0 1px 2px rgba(0,0,0,0.05); }
+.colTitle { margin:0 0 0.5rem 0; font-size:0.95rem; }
+.card { background:#f9fafb; padding:0.5rem; border-radius:4px; margin-bottom:0.5rem; }
